@@ -47,11 +47,17 @@ I connect **backend engineering with DevOps**, building **Java and Go applicatio
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=thphatts&show_icons=true&theme=gruvbox&hide_border=false)
+<p align="center">
+  <img src="./assets/stats.svg" alt="GitHub Stats" />
+</p>
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=thphatts&theme=gruvbox&hide_border=false)
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=thphatts&theme=gruvbox&hide_border=true" alt="GitHub Streak" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=thphatts&layout=compact&theme=gruvbox&hide_border=false)
+<p align="center">
+  <img src="./assets/top-langs.svg" alt="Top Languages" />
+</p>
 
 ---
 
