@@ -17,9 +17,11 @@ I build backend applications with Java, Go, Spring Boot, NestJs, focusing on bac
 I connect **backend engineering with DevOps**, building **Java and Go applications** that are straightforward to deploy, monitor, maintain, and improve.
 
 ### 💻 Tech Stack
-[![Languages](https://skillicons.dev/icons?i=java,go,ts,js,py,c,cpp&theme=dark)](https://skillicons.dev)
-[![Backend](https://skillicons.dev/icons?i=spring,nodejs,nestjs&theme=dark)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=java,go,ts,js&theme=dark)](https://skillicons.dev)
+
+[![Backend](https://skillicons.dev/icons?i=spring,nestjs&theme=dark)](https://skillicons.dev)
 [![Frontend](https://skillicons.dev/icons?i=react&theme=dark)](https://skillicons.dev)
+
 [![Databases](https://skillicons.dev/icons?i=mysql,postgres&theme=dark)](https://skillicons.dev)
 
 ### 🚀 DevOps & Infrastructure
@@ -46,19 +48,10 @@ I connect **backend engineering with DevOps**, building **Java and Go applicatio
 
 
 ## 📊 GitHub Stats
-
-<p align="center">
-  <img src="./assets/stats.svg" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=thphatts&theme=gruvbox&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="./assets/top-langs.svg" alt="Top Languages" />
-</p>
+![](https://github-readme-stats.shion.dev/api?username=callmedinh-bmt&theme=gruvbox&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=callmedinh-bmt&theme=gruvbox&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=callmedinh-bmt&theme=gruvbox&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
-
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 ![Profile Views](https://komarev.com/ghpvc/?username=thphatts&label=Profile%20views&color=blue&style=flat)
