@@ -2,7 +2,7 @@
   "username": "thphatts",
   "name": "Phat",
   "role": "Backend Developer & DevOps Engineer",
-  "location": "",
+  "location": "Ho Chi Minh City, Vietnam",
   "photo": {
     "file": "avatar.jpg",
     "crop": { "left": 121, "top": 19, "width": 222, "height": 222 },
@@ -16,7 +16,7 @@
   ],
   "stack": [
     "Java", "Go", "TypeScript", "JavaScript", "Spring Boot", "NestJS", "React", "PostgreSQL",
-    "MySQL", "Linux", "Docker", "Kubernetes", "NGINX", "Jenkins", "AWS", "Git"
+    "MySQL", "Linux", "Docker", "NGINX", "AWS", "Git"
   ],
   "projects": [
     {
@@ -24,7 +24,7 @@
       "link": "https://github.com/thphatts/NexClinic-Backend",
       "description": "A clinic API for booking visits, managing patient records and handling payments.",
       "language": "Java",
-      "tags": ["Spring Boot", "REST", "WebSocket"]
+      "tags": ["Spring Boot", "Spring Security", "WebSocket","JJWT"]
     },
     {
       "name": "NexClinic-Fontend",
@@ -49,7 +49,7 @@
     }
   ],
   "links": {
-    "Instagram": "",
+    "Facebook": "https://www.facebook.com/share/1FEZnTBjsd/?mibextid=wwXIfr",
     "GitHub": "https://github.com/thphatts",
     "LinkedIn": "https://www.linkedin.com/in/phat-nguyen-82a499411",
     "Email": "mailto:ngthanhphat0812@gmail.com"
