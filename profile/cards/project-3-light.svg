@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="277" viewBox="0 0 630 277" role="img">
+<title>Expense-Tracker-CLI — Track daily expenses in a CSV file and review spending by month. Java, CLI, CSV</title>
+<style>
+@font-face{font-family:JB-latin;src:url(data:font/woff2;base64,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) format('woff2')}
+text{font-family:JB-latin,monospace;font-variant-ligatures:none}
+
+@keyframes pop{0%,100%{opacity:0;transform:scale(.25)}2.5%,79%{opacity:1;transform:scale(1)}83%{opacity:0;transform:scale(.25)}}
+@keyframes enter{0%,100%{opacity:0;transform:translateY(6px)}3%,79%{opacity:1;transform:none}83%{opacity:0}}
+@keyframes flip{0%,100%{opacity:0;transform:perspective(500px) rotateY(90deg)}5%,79%{opacity:1;transform:none}83%{opacity:0}}
+@keyframes drop{0%,100%{opacity:0;transform:translateY(-42px)}2%,79%{opacity:1;transform:none}83%{opacity:0}}
+@keyframes draw{0%,100%{transform:scaleY(0)}3%,79%{transform:scaleY(1)}83%{transform:scaleY(0)}}
+@keyframes glow{0%,100%{opacity:0}3%,79%{opacity:1}83%{opacity:0}}
+@keyframes shine{0%,9%,100%{opacity:0}13%{opacity:.64}17%{opacity:0}}
+@keyframes noise{0%,3%{opacity:1}10%,88%{opacity:0}98%,100%{opacity:1}}
+.flash,.noise{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+  [style]{animation:var(--a) 12s ease-in-out var(--d) infinite both;transform-box:fill-box;transform-origin:center}
+  .branch{transform-origin:top}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="628" height="275" rx="20" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<g class="" style="--a:enter;--d:0ms"><text x="36" y="59" fill="#1E0B0C" font-size="30" text-anchor="start">Expense-Tracker-CLI</text><rect x="589" y="34" width="6" height="6" rx="0" fill="#9A0B10"/><rect x="583" y="40" width="6" height="6" rx="0" fill="#9A0B10"/><rect x="583" y="34" width="6" height="6" rx="0" fill="#9A0B10"/><rect x="589" y="40" width="6" height="6" rx="0" fill="#9A0B10"/><rect x="577" y="46" width="6" height="6" rx="0" fill="#9A0B10"/><rect x="577" y="34" width="6" height="6" rx="0" fill="#9A0B10"/><rect x="589" y="46" width="6" height="6" rx="0" fill="#9A0B10"/><rect x="571" y="52" width="6" height="6" rx="0" fill="#9A0B10"/><rect x="571" y="34" width="6" height="6" rx="0" fill="#9A0B10"/><rect x="589" y="52" width="6" height="6" rx="0" fill="#9A0B10"/><rect x="565" y="58" width="6" height="6" rx="0" fill="#9A0B10"/></g>
+<g class="" style="--a:enter;--d:220ms"><text x="36" y="110" fill="#7A5E5A" font-size="22" text-anchor="start">Track daily expenses in a CSV file and</text></g>
+<g class="" style="--a:enter;--d:330ms"><text x="36" y="143" fill="#7A5E5A" font-size="22" text-anchor="start">review spending by month.</text></g>
+<rect x="36" y="217" width="16" height="16" rx="3" fill="#E1141A" style="--a:pop;--d:420ms"/><g class="" style="--a:enter;--d:510ms"><text x="64" y="232" fill="#1E0B0C" font-size="19" text-anchor="start">Java</text></g>
+<g class="" style="--a:pop;--d:700ms"><rect x="131.6" y="206" width="58" height="38" rx="6" fill="#F1E2DD"/><text x="160.6" y="232" fill="#9A0B10" font-size="19" text-anchor="middle">CLI</text></g>
+<g class="" style="--a:pop;--d:880ms"><rect x="199.6" y="206" width="58" height="38" rx="6" fill="#F1E2DD"/><text x="228.6" y="232" fill="#9A0B10" font-size="19" text-anchor="middle">CSV</text></g>
+
+</svg>

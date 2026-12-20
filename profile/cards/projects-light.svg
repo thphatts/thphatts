@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="90" viewBox="0 0 1280 90" role="img">
+<title>Selected projects</title>
+<style>
+@font-face{font-family:JB-latin;src:url(data:font/woff2;base64,d09GMgABAAAAAAVsABAAAAAAClAAAAURAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhwoBmA/U1RBVDYAdBEICokYhzwLJAABNgIkA0QEIAWEHAcgDAcbPAhRVFE+k32VwFN58mKG8BBHId5U1VCjALqqxqrW8IOrtscZ7/Jd8P+5X577kg+bLSAL2fGtQ5I1phOnVlYRCkkOUFWT3v8/t/wbGE9d6JyipiEd3lg4EGqynFAR/64r0bXZ2f+tGQGypldwTY1lTxZV64BwHD9XYwZkxZz4/mfyL3x47cYjGaBVgO8rLQO//wHaYf+y36r/gTddNyuFkUidRnJJ2n5iJJNklohEQjNJpomxTmhwHu9CvaV2BwZoic/eCwIVAMB4YsRLSCYnQQURCDpsg1VqkQxM8IDy/wEAEobwsP665tikF2EFYIrXh1f8CKOwW8oAZndrTBVyAEOBJy8HZ0oA3NKDjvzz3+ewbsAmegB7+78CS9i3QM91QSwDDd8dBrBeNh0aA9h7bM5jKxHjiIVqAEAADDjQgE2gwYgdQINV2LweFjZppFnzuuhA9GAJCqW31D26c8CSvmIcS0CEBqrG2FroC9UB3YW8f6BCPzGJsUCuFQzhAdmujSu2hBXVdVWbqjZMrl2+vGL39n4pPD748MJO9LpcjXLi++qWJzt14pxidoidNvvFF8T783FGAHvbRzwWeXbiWMvU5ACMxXIh3AeF8fh5jqi7DNPy5qNfQMVc8rTVsT7Cv9zCrmFiE1Kl90wtn6yrdKtwnNnt4r26UHYUp5hSMR1gClN7YsKQVZ6AwfFNe+iz2LbMLvzagJuatr3+BizuvZ5PwabSxGbaK2mZqegj/MgQjhhnOUT8JRsvv85rYU3UHCM0vsO6S69xm3NMjZ1o8GEFsWyUTobmlKayjZa7tWb9L3L+m0v5TakNxW7Mpiu2Vd7OgXkoDaQXtOrjYsETh0qbU+sLVNJmqiA1yAu+PWpDw3naZahnz+cjDyBWiZacU2o/1Z3WfqZVnpPQrNIBBDCZJrqNqw2im/bEwy5mC+v4zcG3fbSZccXDW9rKQ9rT2kNKNaM7rWNAXPCQGn3DcdrhqrDf421XnobIiM3PGaTUfH+Z90B6s2en+bRR/4Jp488g9cr8Gc1VzaWf5jNsYl9/Bo5qYyJxVPPBy4gv3bl7x1MIxLm3rdY3XIyLqIjP6yMI2TlEiMuk5pqeMVzVqJ80MPqnIP7Kla4mwp50q9u4apfUEiqDJ3HhZWiFitGd1i+plEPxU4fQ4lFo+7SjGCtFi+R8k3dgh2GoUh/Wl2Bjbi3xNB7ZQLSSL1b8ytlx/5F3srQ8EwhG22mCV0Rxj6PuJ967XJ70OGe7hfRP1uLFeijRySPoNLKZ8PYriEpavujL7XrdZQTR4gJvyVA+5yskjaSKax9MFoVK+ed5TBdSfhcMjL9yL3J2XeJyL+3iXARLMAZSNT0YAcwH6Qu3CgxYzi+R936vr7T85859Azw/lATNfbr7+dNs2gomK2UICv+XCqsA0hs6wHjm2ra5RM3WUDqET9u3YUhACwIgA7DE8D8CvCJQ6xzkDiHd/j7HQLCPTdECcAlfJU+mvMozVUo8Z1qn1sO8RJsYNzVhOkFQoQlDNT687xqmwBzKgqZFQbSmeQghj4TM6KCFkGguPU3Ior4oyiKKVBppAeJCmdeWQ+rpQ9ZvOVRkVJSU1viZhbiYt4TUYjMG5jX1Fjk5UjYn0o3SdcDSP0Z7Jasi9HFkWkCWsZ0voUfDs0jE0nVOA7QOSm+SVbCliqzv6jORk5uBwNiBFhnig5vJD2hV/gWoEJunXJlEBZDoU/T/NnIKAAA=) format('woff2')}
+text{font-family:JB-latin,monospace;font-variant-ligatures:none}
+
+@keyframes pop{0%,100%{opacity:0;transform:scale(.25)}2.5%,79%{opacity:1;transform:scale(1)}83%{opacity:0;transform:scale(.25)}}
+@keyframes enter{0%,100%{opacity:0;transform:translateY(6px)}3%,79%{opacity:1;transform:none}83%{opacity:0}}
+@keyframes flip{0%,100%{opacity:0;transform:perspective(500px) rotateY(90deg)}5%,79%{opacity:1;transform:none}83%{opacity:0}}
+@keyframes drop{0%,100%{opacity:0;transform:translateY(-42px)}2%,79%{opacity:1;transform:none}83%{opacity:0}}
+@keyframes draw{0%,100%{transform:scaleY(0)}3%,79%{transform:scaleY(1)}83%{transform:scaleY(0)}}
+@keyframes glow{0%,100%{opacity:0}3%,79%{opacity:1}83%{opacity:0}}
+@keyframes shine{0%,9%,100%{opacity:0}13%{opacity:.64}17%{opacity:0}}
+@keyframes noise{0%,3%{opacity:1}10%,88%{opacity:0}98%,100%{opacity:1}}
+.flash,.noise{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+  [style]{animation:var(--a) 12s ease-in-out var(--d) infinite both;transform-box:fill-box;transform-origin:center}
+  .branch{transform-origin:top}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="1278" height="88" rx="20" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<g class="" style="--a:enter;--d:0ms"><text x="36" y="57" fill="#E1141A" font-size="31" text-anchor="start">&gt;</text><text x="70" y="57" fill="#1E0B0C" font-size="30" text-anchor="start">Selected projects</text></g>
+<rect x="898" y="34" width="16" height="16" rx="3" fill="#F7C6BF" style="--a:pop;--d:0ms"/><rect x="920" y="34" width="16" height="16" rx="3" fill="#F7C6BF" style="--a:pop;--d:90ms"/><rect x="942" y="34" width="16" height="16" rx="3" fill="#F7C6BF" style="--a:pop;--d:180ms"/><rect x="964" y="34" width="16" height="16" rx="3" fill="#F7C6BF" style="--a:pop;--d:270ms"/><rect x="986" y="34" width="16" height="16" rx="3" fill="#F08A80" style="--a:pop;--d:360ms"/><rect x="1008" y="34" width="16" height="16" rx="3" fill="#F08A80" style="--a:pop;--d:450ms"/><rect x="1030" y="34" width="16" height="16" rx="3" fill="#F08A80" style="--a:pop;--d:540ms"/><rect x="1052" y="34" width="16" height="16" rx="3" fill="#F08A80" style="--a:pop;--d:630ms"/><rect x="1074" y="34" width="16" height="16" rx="3" fill="#E1141A" style="--a:pop;--d:720ms"/><rect x="1096" y="34" width="16" height="16" rx="3" fill="#E1141A" style="--a:pop;--d:810ms"/><rect x="1118" y="34" width="16" height="16" rx="3" fill="#E1141A" style="--a:pop;--d:900ms"/><rect x="1140" y="34" width="16" height="16" rx="3" fill="#E1141A" style="--a:pop;--d:990ms"/><rect x="1162" y="34" width="16" height="16" rx="3" fill="#9A0B10" style="--a:pop;--d:1080ms"/><rect x="1184" y="34" width="16" height="16" rx="3" fill="#9A0B10" style="--a:pop;--d:1170ms"/><rect x="1206" y="34" width="16" height="16" rx="3" fill="#9A0B10" style="--a:pop;--d:1260ms"/><rect x="1228" y="34" width="16" height="16" rx="3" fill="#9A0B10" style="--a:pop;--d:1350ms"/>
+</svg>

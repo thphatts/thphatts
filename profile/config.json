@@ -1,0 +1,57 @@
+{
+  "username": "thphatts",
+  "name": "Phat",
+  "role": "Backend Developer & DevOps Engineer",
+  "location": "",
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": { "left": 121, "top": 19, "width": 222, "height": 222 },
+    "outline": "M 0 218 Q 14 204 65 192 L 75 178 L 76 151 Q 62 137 62 121 Q 52 112 56 89 L 57 86 Q 50 44 80 20 Q 89 11 111 13 Q 148 11 161 30 Q 176 46 165 91 Q 175 97 160 122 Q 156 138 143 151 L 144 175 L 157 184 L 162 189 Q 201 196 222 220 V222 H0 Z"
+  },
+  "about": [
+    { "message": "Build a pixel portrait for my GitHub profile", "date": "Dec 2026" },
+    { "message": "Explore Java concurrency in backend labs", "date": "Dec 2026" },
+    { "message": "Connect the NexClinic portal to its Spring Boot API", "date": "Nov 2026" },
+    { "message": "Join GitHub as @thphatts", "date": "Jul 2025" }
+  ],
+  "stack": [
+    "Java", "Go", "TypeScript", "JavaScript", "Spring Boot", "NestJS", "React", "PostgreSQL",
+    "MySQL", "Linux", "Docker", "Kubernetes", "NGINX", "Jenkins", "AWS", "Git"
+  ],
+  "projects": [
+    {
+      "name": "NexClinic-Backend",
+      "link": "https://github.com/thphatts/NexClinic-Backend",
+      "description": "A clinic API for booking visits, managing patient records and handling payments.",
+      "language": "Java",
+      "tags": ["Spring Boot", "REST", "WebSocket"]
+    },
+    {
+      "name": "NexClinic-Fontend",
+      "link": "https://github.com/thphatts/NexClinic-Fontend",
+      "description": "A web portal where patients and clinic staff manage appointments.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "React"]
+    },
+    {
+      "name": "Expense-Tracker-CLI",
+      "link": "https://github.com/thphatts/Expense-Tracker-CLI",
+      "description": "Track daily expenses in a CSV file and review spending by month.",
+      "language": "Java",
+      "tags": ["CLI", "CSV"]
+    },
+    {
+      "name": "GitHub-User-Activity",
+      "link": "https://github.com/thphatts/GitHub-User-Activity",
+      "description": "Look up a GitHub user's recent public activity directly from the terminal.",
+      "language": "Java",
+      "tags": ["CLI", "GitHub API"]
+    }
+  ],
+  "links": {
+    "Instagram": "",
+    "GitHub": "https://github.com/thphatts",
+    "LinkedIn": "https://www.linkedin.com/in/phat-nguyen-82a499411",
+    "Email": "mailto:ngthanhphat0812@gmail.com"
+  }
+}
