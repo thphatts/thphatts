@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto'
-import { mkdir, readFile, writeFile } from 'node:fs/promises'
+import { mkdir, readdir, readFile, unlink, writeFile } from 'node:fs/promises'
 import { Card, esc, themes } from './svg.mjs'
 import { portrait, header } from './portrait.mjs'
 import { activity } from './activity.mjs'
@@ -128,6 +128,7 @@ Object.entries(links).forEach(([label, url], i) => add(`link-${label.toLowerCase
   url ? label : label + ' (not configured)', c => button(c, label, i, url), url))
 add('footer', 1280, 90, 'git push origin main — Everything up-to-date', footer)
 
+const generated = new Set()
 async function render(item) {
   const { id, width, height, draw, link, percent } = item
   const base = `profile/cards/${id}`
@@ -135,7 +136,9 @@ async function render(item) {
     const c = new Card(theme, width, height, item.alt)
     draw(c)
     item.caption = c.alt
-    await writeFile(local(`cards/${id}-${theme}.svg`), await c.svg())
+    const file = `${id}-${theme}.svg`
+    await writeFile(local(`cards/${file}`), await c.svg())
+    generated.add(file)
   }
   const picture = `<picture><source media="(prefers-color-scheme: dark)" srcset="${base}-dark.svg"><source media="(prefers-color-scheme: light)" srcset="${base}-light.svg"><img src="${base}-light.svg" width="${percent}%" alt="${esc(item.caption)}"></picture>`
   return link ? `<a href="${esc(link)}">${picture}</a>` : picture
@@ -148,4 +151,11 @@ for (const row of rows) {
   readme += `\n<p align="center">\n${pictures.join('\n')}\n</p>\n`
 }
 await writeFile(local('../README.md'), readme)
-console.log(`Rendered ${rows.flat().length * 2} SVGs and README.md (${data.sample ? 'sample data' : username}).`)
+
+// A renamed social link leaves two files behind. Only prune generated link cards.
+for (const file of await readdir(local('cards/'))) {
+  if (/^link-[a-z0-9-]+-(light|dark)\.svg$/.test(file) && !generated.has(file)) {
+    await unlink(local(`cards/${file}`))
+  }
+}
+console.log(`Rendered ${generated.size} SVGs and README.md (${data.sample ? 'sample data' : username}).`)
