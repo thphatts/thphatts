@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats — Commits 263, PRs 30, Issues 0, Stars 21, Repos 15"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats — Commits 266, PRs 30, Issues 0, Stars 21, Repos 15"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages, Java 41%, TypeScript 19%, HTML 15%, Python 10%, Other 15%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution streak, 308 contributions (Dec 21, 2025 - Dec 25, 2026), 4 days current streak (Dec 21 - Dec 24, 2026), 10 days longest streak (Aug 5 - Aug 14, 2026)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution streak, 311 contributions (Dec 21, 2025 - Dec 26, 2026), 6 days current streak (Dec 21 - Dec 26, 2026), 10 days longest streak (Aug 5 - Aug 14, 2026)"></picture>
 </p>
 
 <p align="center">
